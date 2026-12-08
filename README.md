@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Internet-Browser-With-Extensions&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Internet-Browser-With-Extensions banner" />
 # Internet-Browser-With-Extensions
 > Surf FED - a minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3), including built-in Ad Blocker, Dark Reader, and Page Info examples.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -8,6 +7,14 @@
 </div>
 
 ---
+## Diagrams
+
+![How Surf FED is put together](images/architecture.png)
+
+![Extensions, new in v1.1.0](images/extensions.png)
+
+![Run it, build it, make it yours](images/run-build-icons.png)
+
 
 ![MuseAiBot header](docs/header.png)
 
