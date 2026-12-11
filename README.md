@@ -1,5 +1,7 @@
 <div align="center">
 # Internet-Browser-With-Extensions
+
+![Internet Browser With Extensions](assets/hero.svg)
 > Surf FED - a minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3), including built-in Ad Blocker, Dark Reader, and Page Info examples.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
