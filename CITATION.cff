@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Internet-Browser-With-Extensions, please cite it as below."
+type: software
+title: Internet-Browser-With-Extensions
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Surf FED - a minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3), including built-in Ad Blocker, Dark Reader, and Page Info examples."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Internet-Browser-With-Extensions"
+url: "https://museaibot.github.io/Internet-Browser-With-Extensions/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
